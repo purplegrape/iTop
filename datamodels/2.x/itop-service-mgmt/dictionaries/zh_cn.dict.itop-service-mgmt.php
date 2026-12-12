@@ -64,7 +64,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Menu:Procedure+' => '流程清单',
 
 	'Contract:baseinfo' => '基本信息',
-	'Contract:moreinfo' => '详细信息',
+	'Contract:moreinfo' => '合同信息',
 	'Contract:cost' => '费用信息',
 ]);
 
