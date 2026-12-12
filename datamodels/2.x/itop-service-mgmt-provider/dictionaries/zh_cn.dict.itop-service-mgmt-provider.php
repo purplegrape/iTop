@@ -45,13 +45,13 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'UI-ServiceManagementMenu-ContractsEndingIn30Days' => '近30天内截止的合同',
 
 	'Menu:ProviderContract' => '供应商合同',
-	'Menu:ProviderContract+' => '供应商合同',
+	'Menu:ProviderContract+' => '定义对外提供的服务',
 	'Menu:CustomerContract' => '客户合同',
-	'Menu:CustomerContract+' => '客户合同',
+	'Menu:CustomerContract+' => '定义购买服务的客户',
 	'Menu:ServiceSubcategory' => '子服务',
-	'Menu:ServiceSubcategory+' => '子服务',
+	'Menu:ServiceSubcategory+' => '服务架构的最低层级',
 	'Menu:Service' => '服务',
-	'Menu:Service+' => '服务',
+	'Menu:Service+' => '服务架构的第二层级',
 	'Menu:ServiceElement' => '服务元素',
 	'Menu:ServiceElement+' => '服务元素',
 	'Menu:SLA' => 'SLA',
@@ -59,12 +59,12 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Menu:SLT' => 'SLT',
 	'Menu:SLT+' => '服务级别目标',
 	'Menu:DeliveryModel' => '交付模式',
-	'Menu:DeliveryModel+' => '交付模式',
+	'Menu:DeliveryModel+' => '定义处理工单的团队',
 	'Menu:ServiceFamily' => '服务家族',
 	'Menu:ServiceFamily+' => '服务家族',
 
 	'Contract:baseinfo' => '基本信息',
-	'Contract:moreinfo' => '合同信息',
+	'Contract:moreinfo' => '更多信息',
 	'Contract:cost' => '费用信息',
 ]);
 
@@ -111,9 +111,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Contract/Attribute:organization_name' => '组织名称',
 	'Class:Contract/Attribute:organization_name+' => '通用名称',
 	'Class:Contract/Attribute:contacts_list' => '联系人',
-	'Class:Contract/Attribute:contacts_list+' => '此客户合同相关的所有联系人',
+	'Class:Contract/Attribute:contacts_list+' => '此客户合同相关的联系人',
 	'Class:Contract/Attribute:documents_list' => '文档',
-	'Class:Contract/Attribute:documents_list+' => '此客户合同相关的所有文档',
+	'Class:Contract/Attribute:documents_list+' => '此客户合同相关的文档',
 	'Class:Contract/Attribute:description' => '描述',
 	'Class:Contract/Attribute:description+' => '',
 	'Class:Contract/Attribute:start_date' => '开始日期',
@@ -142,13 +142,13 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Contract/Attribute:provider_name+' => '',
 	'Class:Contract/Attribute:status' => '状态',
 	'Class:Contract/Attribute:status+' => '',
-	'Class:Contract/Attribute:status/Value:implementation' => '生效',
-	'Class:Contract/Attribute:status/Value:implementation+' => '生效',
+	'Class:Contract/Attribute:status/Value:implementation' => '实施',
+	'Class:Contract/Attribute:status/Value:implementation+' => '实施',
 	'Class:Contract/Attribute:status/Value:obsolete' => '废弃',
 	'Class:Contract/Attribute:status/Value:obsolete+' => '废弃',
-	'Class:Contract/Attribute:status/Value:production' => '生产',
-	'Class:Contract/Attribute:status/Value:production+' => '生产',
-	'Class:Contract/Attribute:finalclass' => '合同子类',
+	'Class:Contract/Attribute:status/Value:production' => '正式',
+	'Class:Contract/Attribute:status/Value:production+' => '正式',
+	'Class:Contract/Attribute:finalclass' => '合同类型',
 	'Class:Contract/Attribute:finalclass+' => '根本属性的名称',
 ]);
 
@@ -160,11 +160,11 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:CustomerContract' => '客户合同',
 	'Class:CustomerContract+' => '',
 	'Class:CustomerContract/Attribute:services_list' => '服务',
-	'Class:CustomerContract/Attribute:services_list+' => '此合同包含的所有服务',
+	'Class:CustomerContract/Attribute:services_list+' => '此合同包含的服务',
 	'Class:CustomerContract/Attribute:functionalcis_list' => '配置项',
-	'Class:CustomerContract/Attribute:functionalcis_list+' => '此合同包含的所有配置项',
+	'Class:CustomerContract/Attribute:functionalcis_list+' => '此合同包含的配置项',
 	'Class:CustomerContract/Attribute:providercontracts_list' => '供应商合同',
-	'Class:CustomerContract/Attribute:providercontracts_list+' => '所有提供服务的供应商合同 (支持合同)',
+	'Class:CustomerContract/Attribute:providercontracts_list+' => '提供服务的供应商合同 (支持合同)',
 ]);
 
 //
@@ -175,10 +175,10 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:ProviderContract' => '供应商合同',
 	'Class:ProviderContract+' => '',
 	'Class:ProviderContract/Attribute:functionalcis_list' => '配置项',
-	'Class:ProviderContract/Attribute:functionalcis_list+' => '此合同包含的所有配置项',
+	'Class:ProviderContract/Attribute:functionalcis_list+' => '合同相关的配置项',
 	'Class:ProviderContract/Attribute:sla' => 'SLA',
 	'Class:ProviderContract/Attribute:sla+' => '服务级别协议',
-	'Class:ProviderContract/Attribute:coverage' => '服务时间',
+	'Class:ProviderContract/Attribute:coverage' => '服务时间窗口',
 	'Class:ProviderContract/Attribute:coverage+' => '',
 ]);
 
@@ -223,7 +223,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:lnkFunctionalCIToProviderContract' => '链接 功能配置项/供应商合同',
+	'Class:lnkFunctionalCIToProviderContract' => '链接 功能性配置项/供应商合同',
 	'Class:lnkFunctionalCIToProviderContract+' => '',
 	'Class:lnkFunctionalCIToProviderContract/Name' => '%1$s / %2$s',
 	'Class:lnkFunctionalCIToProviderContract/Attribute:providercontract_id' => '供应商合同',
@@ -248,7 +248,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:ServiceFamily/Attribute:icon' => '图标',
 	'Class:ServiceFamily/Attribute:icon+' => '',
 	'Class:ServiceFamily/Attribute:services_list' => '服务',
-	'Class:ServiceFamily/Attribute:services_list+' => '列表中包含的所有服务',
+	'Class:ServiceFamily/Attribute:services_list+' => '列表中包含的服务',
 ]);
 
 //
@@ -272,13 +272,13 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Service/Attribute:servicefamily_name' => '服务家族名称',
 	'Class:Service/Attribute:servicefamily_name+' => '',
 	'Class:Service/Attribute:documents_list' => '文档',
-	'Class:Service/Attribute:documents_list+' => '此服务相关的所有文档',
+	'Class:Service/Attribute:documents_list+' => '此服务相关的文档',
 	'Class:Service/Attribute:contacts_list' => '联系人',
-	'Class:Service/Attribute:contacts_list+' => '此服务相关的所有联系人',
+	'Class:Service/Attribute:contacts_list+' => '此服务相关的联系人',
 	'Class:Service/Attribute:status' => '状态',
 	'Class:Service/Attribute:status+' => '',
-	'Class:Service/Attribute:status/Value:implementation' => '生效',
-	'Class:Service/Attribute:status/Value:implementation+' => '生效',
+	'Class:Service/Attribute:status/Value:implementation' => '实施',
+	'Class:Service/Attribute:status/Value:implementation+' => '实施',
 	'Class:Service/Attribute:status/Value:obsolete' => '废弃',
 	'Class:Service/Attribute:status/Value:obsolete+' => '',
 	'Class:Service/Attribute:status/Value:production' => '生产',
@@ -345,8 +345,8 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:ServiceSubcategory/Attribute:service_name+' => '',
 	'Class:ServiceSubcategory/Attribute:status' => '状态',
 	'Class:ServiceSubcategory/Attribute:status+' => '',
-	'Class:ServiceSubcategory/Attribute:status/Value:implementation' => '生效',
-	'Class:ServiceSubcategory/Attribute:status/Value:implementation+' => '生效',
+	'Class:ServiceSubcategory/Attribute:status/Value:implementation' => '实施',
+	'Class:ServiceSubcategory/Attribute:status/Value:implementation+' => '实施',
 	'Class:ServiceSubcategory/Attribute:status/Value:obsolete' => '废弃',
 	'Class:ServiceSubcategory/Attribute:status/Value:obsolete+' => '废弃',
 	'Class:ServiceSubcategory/Attribute:status/Value:production' => '生产',
@@ -368,7 +368,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:SLA' => 'SLA',
 	'Class:SLA+' => '',
-	'Class:SLA/Attribute:name' => '名称',
+	'Class:SLA/Attribute:name' => 'SLA 名称',
 	'Class:SLA/Attribute:name+' => '',
 	'Class:SLA/Attribute:description' => '描述',
 	'Class:SLA/Attribute:description+' => '',
@@ -377,10 +377,10 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:SLA/Attribute:organization_name' => '组织名称',
 	'Class:SLA/Attribute:organization_name+' => '',
 	'Class:SLA/Attribute:slts_list' => 'SLT',
-	'Class:SLA/Attribute:slts_list+' => '此 SLA 包含的所有服务级别目标',
+	'Class:SLA/Attribute:slts_list+' => '此 SLA 包含的 SLT',
 	'Class:SLA/Attribute:customercontracts_list' => '客户合同',
-	'Class:SLA/Attribute:customercontracts_list+' => '使用此 SLA 的所有客户合同',
-	'Class:SLA/Error:UniqueLnkCustomerContractToService' => '无法保存客户合同 %1$s 与服务 %2$s 之间的链接: SLA 已存在',
+	'Class:SLA/Attribute:customercontracts_list+' => '使用此 SLA 的客户合同',
+	'Class:SLA/Error:UniqueLnkCustomerContractToService' => '不能保存客户合同 %1$s 于服务 %2$s 的关联: SLA 已存在',
 ]);
 
 //
@@ -390,12 +390,12 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:SLT' => 'SLT',
 	'Class:SLT+' => '',
-	'Class:SLT/Attribute:name' => '名称',
+	'Class:SLT/Attribute:name' => 'SLT 名称',
 	'Class:SLT/Attribute:name+' => '',
 	'Class:SLT/Attribute:priority' => '优先级',
 	'Class:SLT/Attribute:priority+' => '',
-	'Class:SLT/Attribute:priority/Value:1' => '严重',
-	'Class:SLT/Attribute:priority/Value:1+' => '严重',
+	'Class:SLT/Attribute:priority/Value:1' => '紧急',
+	'Class:SLT/Attribute:priority/Value:1+' => '紧急',
 	'Class:SLT/Attribute:priority/Value:2' => '高',
 	'Class:SLT/Attribute:priority/Value:2+' => '高',
 	'Class:SLT/Attribute:priority/Value:3' => '中',
@@ -408,7 +408,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:SLT/Attribute:request_type/Value:incident+' => '事件',
 	'Class:SLT/Attribute:request_type/Value:service_request' => '服务需求',
 	'Class:SLT/Attribute:request_type/Value:service_request+' => '服务需求',
-	'Class:SLT/Attribute:metric' => '指标',
+	'Class:SLT/Attribute:metric' => '衡量指标',
 	'Class:SLT/Attribute:metric+' => '',
 	'Class:SLT/Attribute:metric/Value:tto' => 'TTO',
 	'Class:SLT/Attribute:metric/Value:tto+' => '响应时间',
@@ -416,7 +416,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:SLT/Attribute:metric/Value:ttr+' => '解决时限',
 	'Class:SLT/Attribute:value' => '值',
 	'Class:SLT/Attribute:value+' => '',
-	'Class:SLT/Attribute:unit' => '计量单位',
+	'Class:SLT/Attribute:unit' => '度量单位',
 	'Class:SLT/Attribute:unit+' => '',
 	'Class:SLT/Attribute:unit/Value:hours' => '小时',
 	'Class:SLT/Attribute:unit/Value:hours+' => '小时',
@@ -429,7 +429,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:lnkSLAToSLT' => '链接 SLA / SLT',
+	'Class:lnkSLAToSLT' => '链接 SLA/SLT',
 	'Class:lnkSLAToSLT+' => '',
 	'Class:lnkSLAToSLT/Name' => '%1$s / %2$s',
 	'Class:lnkSLAToSLT/Attribute:sla_id' => 'SLA',
@@ -442,7 +442,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:lnkSLAToSLT/Attribute:slt_name+' => '',
 	'Class:lnkSLAToSLT/Attribute:slt_metric' => 'SLT 指标',
 	'Class:lnkSLAToSLT/Attribute:slt_metric+' => '',
-	'Class:lnkSLAToSLT/Attribute:slt_request_type' => 'SLT 类型',
+	'Class:lnkSLAToSLT/Attribute:slt_request_type' => 'SLT 类别',
 	'Class:lnkSLAToSLT/Attribute:slt_request_type+' => '',
 	'Class:lnkSLAToSLT/Attribute:slt_ticket_priority' => 'SLT 工单优先级',
 	'Class:lnkSLAToSLT/Attribute:slt_ticket_priority+' => '',
@@ -497,16 +497,16 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:lnkCustomerContractToFunctionalCI' => '链接 客户合同/功能配置项',
+	'Class:lnkCustomerContractToFunctionalCI' => '链接 客户合同/功能性配置项',
 	'Class:lnkCustomerContractToFunctionalCI+' => '',
 	'Class:lnkCustomerContractToFunctionalCI/Name' => '%1$s / %2$s',
 	'Class:lnkCustomerContractToFunctionalCI/Attribute:customercontract_id' => '客户合同',
 	'Class:lnkCustomerContractToFunctionalCI/Attribute:customercontract_id+' => '',
 	'Class:lnkCustomerContractToFunctionalCI/Attribute:customercontract_name' => '客户合同名称',
 	'Class:lnkCustomerContractToFunctionalCI/Attribute:customercontract_name+' => '',
-	'Class:lnkCustomerContractToFunctionalCI/Attribute:functionalci_id' => '配置项',
+	'Class:lnkCustomerContractToFunctionalCI/Attribute:functionalci_id' => '功能性配置项',
 	'Class:lnkCustomerContractToFunctionalCI/Attribute:functionalci_id+' => '',
-	'Class:lnkCustomerContractToFunctionalCI/Attribute:functionalci_name' => '配置项名称',
+	'Class:lnkCustomerContractToFunctionalCI/Attribute:functionalci_name' => '功能性配置项名称',
 	'Class:lnkCustomerContractToFunctionalCI/Attribute:functionalci_name+' => '',
 ]);
 
@@ -517,7 +517,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:DeliveryModel' => '交付模式',
 	'Class:DeliveryModel+' => '',
-	'Class:DeliveryModel/Attribute:name' => '名称',
+	'Class:DeliveryModel/Attribute:name' => '交付模式名称',
 	'Class:DeliveryModel/Attribute:name+' => '',
 	'Class:DeliveryModel/Attribute:org_id' => '组织',
 	'Class:DeliveryModel/Attribute:org_id+' => '',
@@ -526,9 +526,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:DeliveryModel/Attribute:description' => '描述',
 	'Class:DeliveryModel/Attribute:description+' => '',
 	'Class:DeliveryModel/Attribute:contacts_list' => '联系人',
-	'Class:DeliveryModel/Attribute:contacts_list+' => '此交付模式相关的所有联系人 (包括团队和个体)',
+	'Class:DeliveryModel/Attribute:contacts_list+' => '必须至少有一个团队才能进行工单分配',
 	'Class:DeliveryModel/Attribute:customers_list' => '客户',
-	'Class:DeliveryModel/Attribute:customers_list+' => '所有使用此交付模式的客户',
+	'Class:DeliveryModel/Attribute:customers_list+' => '使用此交付模式的客户',
 ]);
 
 //

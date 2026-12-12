@@ -17,9 +17,10 @@
  *
  * You should have received a copy of the GNU Affero General Public License
  */
+
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'UI:Object:Modal:Title' => '创建对象',
-	'UI:Object:Modal:Create:MandatoryAttributeBlobInputs:Warning:Text' => '当前表单包含一个模态模式下不支持的必填文件属性. 创建/修改此对象可能无法进行, 其需要在页表单中完成.',
+	'UI:Object:Modal:Create:MandatoryAttributeBlobInputs:Warning:Text' => '当前表单含有一个必填的文件属性, 而该属性无法在弹窗模式下设置. 因此创建出的对象将不完整, 请改用整页表单编辑以补全.',
 	'UI:Object:Modal:Modify:MandatoryAttributeBlobInputs:Warning:Text' => '当前表单包含一个模态模式下不支持的必填文件属性. 此对象信息不完整, 请在页表单中完成编辑.',
 	'UI:Object:Modal:Modify:Filled:MandatoryAttributeBlobInputs:Warning:Text' => '当前表单包含一个模态模式下不支持的必填文件属性.',
 ]);

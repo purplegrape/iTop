@@ -28,7 +28,7 @@
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Relation:impacts/Description' 	  => '受影响的元素',
+	'Relation:impacts/Description'    => '被影响的元素',
 	'Relation:impacts/DownStream'     => '影响...',
 	'Relation:impacts/DownStream+'    => '受影响的元素',
 	'Relation:impacts/UpStream'       => '依赖于...',
@@ -84,12 +84,12 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:lnkContactToFunctionalCI' => '链接 联系人/功能项',
+	'Class:lnkContactToFunctionalCI' => '链接 联系人/功能性配置项',
 	'Class:lnkContactToFunctionalCI+' => '',
 	'Class:lnkContactToFunctionalCI/Name' => '%1$s / %2$s',
-	'Class:lnkContactToFunctionalCI/Attribute:functionalci_id' => '功能项',
+	'Class:lnkContactToFunctionalCI/Attribute:functionalci_id' => '功能性配置项',
 	'Class:lnkContactToFunctionalCI/Attribute:functionalci_id+' => '',
-	'Class:lnkContactToFunctionalCI/Attribute:functionalci_name' => '功能项名称',
+	'Class:lnkContactToFunctionalCI/Attribute:functionalci_name' => '功能性配置项名称',
 	'Class:lnkContactToFunctionalCI/Attribute:functionalci_name+' => '',
 	'Class:lnkContactToFunctionalCI/Attribute:contact_id' => '联系人',
 	'Class:lnkContactToFunctionalCI/Attribute:contact_id+' => '',
@@ -102,7 +102,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:FunctionalCI' => '功能配置项',
+	'Class:FunctionalCI' => '功能性配置项',
 	'Class:FunctionalCI+' => '',
 	'Class:FunctionalCI/Attribute:name' => '名称',
 	'Class:FunctionalCI/Attribute:name+' => '',
@@ -111,8 +111,8 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:FunctionalCI/Attribute:org_id' => '组织',
 	'Class:FunctionalCI/Attribute:org_id+' => '',
 	'Class:FunctionalCI/Attribute:organization_name' => '组织名称',
-	'Class:FunctionalCI/Attribute:organization_name+' => '通用名',
-	'Class:FunctionalCI/Attribute:business_criticity' => '业务级别',
+	'Class:FunctionalCI/Attribute:organization_name+' => '通用名称',
+	'Class:FunctionalCI/Attribute:business_criticity' => '业务关键性',
 	'Class:FunctionalCI/Attribute:business_criticity+' => '',
 	'Class:FunctionalCI/Attribute:business_criticity/Value:high' => '高',
 	'Class:FunctionalCI/Attribute:business_criticity/Value:high+' => '高',
@@ -123,17 +123,17 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:FunctionalCI/Attribute:move2production' => '投产日期',
 	'Class:FunctionalCI/Attribute:move2production+' => '',
 	'Class:FunctionalCI/Attribute:contacts_list' => '联系人',
-	'Class:FunctionalCI/Attribute:contacts_list+' => '此配置项的所有联系人',
+	'Class:FunctionalCI/Attribute:contacts_list+' => '此配置项的联系人',
 	'Class:FunctionalCI/Attribute:documents_list' => '文档',
-	'Class:FunctionalCI/Attribute:documents_list+' => '此配置项相关的所有文档',
+	'Class:FunctionalCI/Attribute:documents_list+' => '此配置项相关的文档',
 	'Class:FunctionalCI/Attribute:applicationsolution_list' => '应用方案',
-	'Class:FunctionalCI/Attribute:applicationsolution_list+' => '此配置项依赖的所有应用方案',
+	'Class:FunctionalCI/Attribute:applicationsolution_list+' => '此配置项依赖的应用方案',
 	'Class:FunctionalCI/Attribute:softwares_list' => '软件',
-	'Class:FunctionalCI/Attribute:softwares_list+' => '此配置项上已安装的所有软件',
-	'Class:FunctionalCI/Attribute:finalclass' => '配置项子类',
+	'Class:FunctionalCI/Attribute:softwares_list+' => '此配置项上已安装的软件',
+	'Class:FunctionalCI/Attribute:finalclass' => '配置项类型',
 	'Class:FunctionalCI/Attribute:finalclass+' => '根本属性的名称',
 	'Class:FunctionalCI/Tab:OpenedTickets' => '活跃的工单',
-	'Class:FunctionalCI/Tab:OpenedTickets+' => '影响当前功能配置项的活跃工单',
+	'Class:FunctionalCI/Tab:OpenedTickets+' => '影响当前功能性配置项的活跃工单',
 ]);
 
 //
@@ -148,12 +148,12 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:PhysicalDevice/Attribute:serialnumber+' => '',
 	'Class:PhysicalDevice/Attribute:location_id' => '位置',
 	'Class:PhysicalDevice/Attribute:location_id+' => '',
-	'Class:PhysicalDevice/Attribute:location_name' => '名称',
+	'Class:PhysicalDevice/Attribute:location_name' => '位置名称',
 	'Class:PhysicalDevice/Attribute:location_name+' => '',
 	'Class:PhysicalDevice/Attribute:status' => '状态',
 	'Class:PhysicalDevice/Attribute:status+' => '',
-	'Class:PhysicalDevice/Attribute:status/Value:implementation' => '生效',
-	'Class:PhysicalDevice/Attribute:status/Value:implementation+' => '生效',
+	'Class:PhysicalDevice/Attribute:status/Value:implementation' => '实施',
+	'Class:PhysicalDevice/Attribute:status/Value:implementation+' => '实施',
 	'Class:PhysicalDevice/Attribute:status/Value:obsolete' => '废弃',
 	'Class:PhysicalDevice/Attribute:status/Value:obsolete+' => '废弃',
 	'Class:PhysicalDevice/Attribute:status/Value:production' => '生产',
@@ -187,9 +187,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Rack/Attribute:nb_u' => '机架高度',
 	'Class:Rack/Attribute:nb_u+' => '',
 	'Class:Rack/Attribute:device_list' => '设备',
-	'Class:Rack/Attribute:device_list+' => '此机架托管的所有物理设备',
+	'Class:Rack/Attribute:device_list+' => '此机架托管的物理设备',
 	'Class:Rack/Attribute:enclosure_list' => '机柜',
-	'Class:Rack/Attribute:enclosure_list+' => '此机架上的所有机柜',
+	'Class:Rack/Attribute:enclosure_list+' => '此机架里的机柜',
 ]);
 
 //
@@ -221,7 +221,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:MobilePhone+' => '',
 	'Class:MobilePhone/Attribute:imei' => 'IMEI',
 	'Class:MobilePhone/Attribute:imei+' => '',
-	'Class:MobilePhone/Attribute:hw_pin' => '硬件PIN 码',
+	'Class:MobilePhone/Attribute:hw_pin' => '硬件PIN码',
 	'Class:MobilePhone/Attribute:hw_pin+' => '',
 ]);
 
@@ -249,12 +249,12 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:ConnectableCI' => '可连接的配置项',
-	'Class:ConnectableCI+' => '物理配置项',
+	'Class:ConnectableCI+' => '可联网的物理设备',
 	'Class:ConnectableCI/ComplementaryName' => '%1$s - %2$s',
 	'Class:ConnectableCI/Attribute:networkdevice_list' => '网络设备',
-	'Class:ConnectableCI/Attribute:networkdevice_list+' => '所有连接到此设备的网络设备',
+	'Class:ConnectableCI/Attribute:networkdevice_list+' => '这台设备所连接的网络设备',
 	'Class:ConnectableCI/Attribute:physicalinterface_list' => '网卡',
-	'Class:ConnectableCI/Attribute:physicalinterface_list+' => '所有物理网卡',
+	'Class:ConnectableCI/Attribute:physicalinterface_list+' => '物理网卡',
 ]);
 
 //
@@ -275,7 +275,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:DatacenterDevice/Attribute:enclosure_name+' => '',
 	'Class:DatacenterDevice/Attribute:nb_u' => '高度',
 	'Class:DatacenterDevice/Attribute:nb_u+' => '',
-	'Class:DatacenterDevice/Attribute:managementip' => '管理IP',
+	'Class:DatacenterDevice/Attribute:managementip' => '管理 IP',
 	'Class:DatacenterDevice/Attribute:managementip+' => '',
 	'Class:DatacenterDevice/Attribute:powerA_id' => '电源A',
 	'Class:DatacenterDevice/Attribute:powerA_id+' => '',
@@ -286,14 +286,14 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:DatacenterDevice/Attribute:powerB_name' => '电源B名称',
 	'Class:DatacenterDevice/Attribute:powerB_name+' => '',
 	'Class:DatacenterDevice/Attribute:fiberinterfacelist_list' => '光口',
-	'Class:DatacenterDevice/Attribute:fiberinterfacelist_list+' => '此设备的所有光纤接口',
+	'Class:DatacenterDevice/Attribute:fiberinterfacelist_list+' => '此设备的光纤接口',
 	'Class:DatacenterDevice/Attribute:san_list' => '光纤交换机',
-	'Class:DatacenterDevice/Attribute:san_list+' => '连接到此设备的所有光纤交换机',
+	'Class:DatacenterDevice/Attribute:san_list+' => '连接到这台设备的光纤交换机',
 	'Class:DatacenterDevice/Attribute:redundancy' => '冗余',
-	'Class:DatacenterDevice/Attribute:redundancy/count' => '此设备运行正常至少需要一路电源 (A或B)',
+	'Class:DatacenterDevice/Attribute:redundancy/count' => '至少一路电源 (A 或 B) 正常时, 设备 %2$s 才处于正常状态',
 	// Unused yet
-	'Class:DatacenterDevice/Attribute:redundancy/disabled' => '所有电源正常, 此设备才正常',
-	'Class:DatacenterDevice/Attribute:redundancy/percent' => '至少%1$s %%路电源正常, 设备才正常',
+	'Class:DatacenterDevice/Attribute:redundancy/disabled' => '所有电源都正常时, 设备 %2$s 才处于正常状态',
+	'Class:DatacenterDevice/Attribute:redundancy/percent' => '至少 %1$s %% 的电源正常时, 设备 %2$s 才处于正常状态',
 ]);
 
 //
@@ -309,7 +309,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:NetworkDevice/Attribute:networkdevicetype_name' => '网络设备类型名称',
 	'Class:NetworkDevice/Attribute:networkdevicetype_name+' => '',
 	'Class:NetworkDevice/Attribute:connectablecis_list' => '设备',
-	'Class:NetworkDevice/Attribute:connectablecis_list+' => '连接到此网络设备的所有设备',
+	'Class:NetworkDevice/Attribute:connectablecis_list+' => '连接到此网络设备的设备',
 	'Class:NetworkDevice/Attribute:iosversion_id' => 'IOS 版本',
 	'Class:NetworkDevice/Attribute:iosversion_id+' => '',
 	'Class:NetworkDevice/Attribute:iosversion_name' => 'IOS 版本名称',
@@ -343,7 +343,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Server/Attribute:ram' => '内存',
 	'Class:Server/Attribute:ram+' => '',
 	'Class:Server/Attribute:logicalvolumes_list' => '逻辑卷',
-	'Class:Server/Attribute:logicalvolumes_list+' => '连接到此物理机的所有逻辑卷',
+	'Class:Server/Attribute:logicalvolumes_list+' => '连接到此物理机的逻辑卷',
 ]);
 
 //
@@ -355,7 +355,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:StorageSystem+' => '',
 	'Class:StorageSystem/ComplementaryName' => '%1$s - %2$s',
 	'Class:StorageSystem/Attribute:logicalvolume_list' => '逻辑卷',
-	'Class:StorageSystem/Attribute:logicalvolume_list+' => '此存储系统包含的所有逻辑卷',
+	'Class:StorageSystem/Attribute:logicalvolume_list+' => '此存储系统包含的逻辑卷',
 ]);
 
 //
@@ -367,7 +367,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:SANSwitch+' => '',
 	'Class:SANSwitch/ComplementaryName' => '%1$s - %2$s',
 	'Class:SANSwitch/Attribute:datacenterdevice_list' => '设备',
-	'Class:SANSwitch/Attribute:datacenterdevice_list+' => '连接到此光纤交换机的所有设备',
+	'Class:SANSwitch/Attribute:datacenterdevice_list+' => '连接到此光纤交换机的设备',
 ]);
 
 //
@@ -379,7 +379,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:TapeLibrary+' => '',
 	'Class:TapeLibrary/ComplementaryName' => '%1$s - %2$s',
 	'Class:TapeLibrary/Attribute:tapes_list' => '磁带',
-	'Class:TapeLibrary/Attribute:tapes_list+' => '此磁带库里的所有磁带',
+	'Class:TapeLibrary/Attribute:tapes_list+' => '此磁带库里的磁带',
 ]);
 
 //
@@ -391,7 +391,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:NAS+' => '',
 	'Class:NAS/ComplementaryName' => '%1$s - %2$s',
 	'Class:NAS/Attribute:nasfilesystem_list' => '文件系统',
-	'Class:NAS/Attribute:nasfilesystem_list+' => '此NAS里的所有文件系统',
+	'Class:NAS/Attribute:nasfilesystem_list+' => '此 NAS 里的文件系统',
 ]);
 
 //
@@ -451,7 +451,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:PowerSource+' => '',
 	'Class:PowerSource/ComplementaryName' => '%1$s - %2$s',
 	'Class:PowerSource/Attribute:pdus_list' => 'PDU',
-	'Class:PowerSource/Attribute:pdus_list+' => '使用此动力电源的所有 PDU',
+	'Class:PowerSource/Attribute:pdus_list+' => '使用此动力电源的 PDU',
 ]);
 
 //
@@ -497,7 +497,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Enclosure/Attribute:nb_u' => '高度',
 	'Class:Enclosure/Attribute:nb_u+' => '',
 	'Class:Enclosure/Attribute:device_list' => '设备',
-	'Class:Enclosure/Attribute:device_list+' => '此机柜的所有设备',
+	'Class:Enclosure/Attribute:device_list+' => '此机柜的设备',
 ]);
 
 //
@@ -508,9 +508,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:ApplicationSolution' => '应用方案',
 	'Class:ApplicationSolution+' => '',
 	'Class:ApplicationSolution/Attribute:functionalcis_list' => '配置项',
-	'Class:ApplicationSolution/Attribute:functionalcis_list+' => '此应用方案包含的所有配置项',
+	'Class:ApplicationSolution/Attribute:functionalcis_list+' => '此应用方案包含的配置项',
 	'Class:ApplicationSolution/Attribute:businessprocess_list' => '业务流程',
-	'Class:ApplicationSolution/Attribute:businessprocess_list+' => '依赖此应用方案的所有业务流程',
+	'Class:ApplicationSolution/Attribute:businessprocess_list+' => '依赖此应用方案的业务流程',
 	'Class:ApplicationSolution/Attribute:status' => '状态',
 	'Class:ApplicationSolution/Attribute:status+' => '',
 	'Class:ApplicationSolution/Attribute:status/Value:active' => '启用',
@@ -531,7 +531,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:BusinessProcess' => '业务流程',
 	'Class:BusinessProcess+' => '',
 	'Class:BusinessProcess/Attribute:applicationsolutions_list' => '应用方案',
-	'Class:BusinessProcess/Attribute:applicationsolutions_list+' => '影响此业务流程的所有应用方案',
+	'Class:BusinessProcess/Attribute:applicationsolutions_list+' => '影响此业务流程的应用方案',
 	'Class:BusinessProcess/Attribute:status' => '状态',
 	'Class:BusinessProcess/Attribute:status+' => '',
 	'Class:BusinessProcess/Attribute:status/Value:active' => '启用',
@@ -577,7 +577,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Middleware' => '中间件',
 	'Class:Middleware+' => '',
 	'Class:Middleware/Attribute:middlewareinstance_list' => '中间件实例',
-	'Class:Middleware/Attribute:middlewareinstance_list+' => '此中间件的所有实例',
+	'Class:Middleware/Attribute:middlewareinstance_list+' => '此中间件的实例',
 ]);
 
 //
@@ -588,7 +588,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:DBServer' => '数据库服务器',
 	'Class:DBServer+' => '',
 	'Class:DBServer/Attribute:dbschema_list' => '数据库模式',
-	'Class:DBServer/Attribute:dbschema_list+' => '此数据库服务器上的所有逻辑数据库',
+	'Class:DBServer/Attribute:dbschema_list+' => '此数据库服务器上的数据库模式',
 ]);
 
 //
@@ -599,7 +599,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:WebServer' => 'Web 服务器',
 	'Class:WebServer+' => '',
 	'Class:WebServer/Attribute:webapp_list' => 'Web 应用',
-	'Class:WebServer/Attribute:webapp_list+' => '此 web 服务器上的所有 web 应用',
+	'Class:WebServer/Attribute:webapp_list+' => '此 web 服务器上的 web 应用',
 ]);
 
 //
@@ -640,7 +640,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:DatabaseSchema' => '数据库模式',
-	'Class:DatabaseSchema+' => '运行在数据库服务器上的逻辑数据库',
+	'Class:DatabaseSchema+' => '',
 	'Class:DatabaseSchema/ComplementaryName' => '%1$s - %2$s',
 	'Class:DatabaseSchema/Attribute:dbserver_id' => '数据库服务器',
 	'Class:DatabaseSchema/Attribute:dbserver_id+' => '',
@@ -673,8 +673,8 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:VirtualDevice+' => '',
 	'Class:VirtualDevice/Attribute:status' => '状态',
 	'Class:VirtualDevice/Attribute:status+' => '',
-	'Class:VirtualDevice/Attribute:status/Value:implementation' => '生效',
-	'Class:VirtualDevice/Attribute:status/Value:implementation+' => '生效',
+	'Class:VirtualDevice/Attribute:status/Value:implementation' => '实施',
+	'Class:VirtualDevice/Attribute:status/Value:implementation+' => '实施',
 	'Class:VirtualDevice/Attribute:status/Value:obsolete' => '废弃',
 	'Class:VirtualDevice/Attribute:status/Value:obsolete+' => '废弃',
 	'Class:VirtualDevice/Attribute:status/Value:production' => '生产',
@@ -682,7 +682,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:VirtualDevice/Attribute:status/Value:stock' => '库存',
 	'Class:VirtualDevice/Attribute:status/Value:stock+' => '库存',
 	'Class:VirtualDevice/Attribute:logicalvolumes_list' => '逻辑卷',
-	'Class:VirtualDevice/Attribute:logicalvolumes_list+' => '此设备使用的所有逻辑卷',
+	'Class:VirtualDevice/Attribute:logicalvolumes_list+' => '此设备使用的逻辑卷',
 ]);
 
 //
@@ -690,10 +690,10 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:VirtualHost' => '虚拟化主机',
+	'Class:VirtualHost' => '虚拟化宿主机',
 	'Class:VirtualHost+' => '',
 	'Class:VirtualHost/Attribute:virtualmachine_list' => '虚拟机',
-	'Class:VirtualHost/Attribute:virtualmachine_list+' => '此虚拟化主机托管的所有虚拟机',
+	'Class:VirtualHost/Attribute:virtualmachine_list+' => '此虚拟化宿主机托管的虚拟机',
 ]);
 
 //
@@ -703,9 +703,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Hypervisor' => '虚拟机管理器',
 	'Class:Hypervisor+' => '',
-	'Class:Hypervisor/Attribute:farm_id' => '集群',
+	'Class:Hypervisor/Attribute:farm_id' => '虚拟化集群',
 	'Class:Hypervisor/Attribute:farm_id+' => '',
-	'Class:Hypervisor/Attribute:farm_name' => '集群名称',
+	'Class:Hypervisor/Attribute:farm_name' => '虚拟化集群名称',
 	'Class:Hypervisor/Attribute:farm_name+' => '',
 	'Class:Hypervisor/Attribute:server_id' => '物理机',
 	'Class:Hypervisor/Attribute:server_id+' => '',
@@ -718,14 +718,14 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:Farm' => '集群',
+	'Class:Farm' => '虚拟化集群',
 	'Class:Farm+' => '',
-	'Class:Farm/Attribute:hypervisor_list' => '虚拟机管理器',
-	'Class:Farm/Attribute:hypervisor_list+' => '集群由哪些虚拟机管理器组成',
+	'Class:Farm/Attribute:hypervisor_list' => '虚拟化管理器',
+	'Class:Farm/Attribute:hypervisor_list+' => '集群由哪些虚拟化管理器组成',
 	'Class:Farm/Attribute:redundancy' => '高可用性',
-	'Class:Farm/Attribute:redundancy/disabled' => '所有虚拟机管理器正常, 集群才正常',
-	'Class:Farm/Attribute:redundancy/count' => '至少%1$s个虚拟机管理器是正常的, 集群才是正常的',
-	'Class:Farm/Attribute:redundancy/percent' => '至少%1$s %%的虚拟机管理器是正常的, 集群才正常',
+	'Class:Farm/Attribute:redundancy/disabled' => '所有虚拟化管理器正常, 虚拟化集群才正常',
+	'Class:Farm/Attribute:redundancy/count' => '至少 %1$s 个虚拟化管理器是正常的, 虚拟化集群才正常',
+	'Class:Farm/Attribute:redundancy/percent' => '至少 %1$s %% 的虚拟化管理器是正常的, 虚拟化集群才正常',
 ]);
 
 //
@@ -736,9 +736,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:VirtualMachine' => '虚拟机',
 	'Class:VirtualMachine+' => '',
 	'Class:VirtualMachine/ComplementaryName' => '%1$s - %2$s',
-	'Class:VirtualMachine/Attribute:virtualhost_id' => '虚拟化主机',
+	'Class:VirtualMachine/Attribute:virtualhost_id' => '虚拟化宿主机',
 	'Class:VirtualMachine/Attribute:virtualhost_id+' => '',
-	'Class:VirtualMachine/Attribute:virtualhost_name' => '名称',
+	'Class:VirtualMachine/Attribute:virtualhost_name' => '虚拟化宿主机名称',
 	'Class:VirtualMachine/Attribute:virtualhost_name+' => '',
 	'Class:VirtualMachine/Attribute:osfamily_id' => 'OS 家族',
 	'Class:VirtualMachine/Attribute:osfamily_id+' => '',
@@ -756,10 +756,10 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:VirtualMachine/Attribute:cpu+' => '',
 	'Class:VirtualMachine/Attribute:ram' => '内存',
 	'Class:VirtualMachine/Attribute:ram+' => '',
-	'Class:VirtualMachine/Attribute:managementip' => '管理IP',
+	'Class:VirtualMachine/Attribute:managementip' => '管理 IP',
 	'Class:VirtualMachine/Attribute:managementip+' => '',
 	'Class:VirtualMachine/Attribute:logicalinterface_list' => '网卡',
-	'Class:VirtualMachine/Attribute:logicalinterface_list+' => '所有逻辑网卡',
+	'Class:VirtualMachine/Attribute:logicalinterface_list+' => '逻辑网卡',
 ]);
 
 //
@@ -769,7 +769,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:LogicalVolume' => '逻辑卷',
 	'Class:LogicalVolume+' => '',
-	'Class:LogicalVolume/Attribute:name' => '名称',
+	'Class:LogicalVolume/Attribute:name' => '逻辑卷名称',
 	'Class:LogicalVolume/Attribute:name+' => '',
 	'Class:LogicalVolume/Attribute:lun_id' => 'LUN ID',
 	'Class:LogicalVolume/Attribute:lun_id+' => '',
@@ -786,7 +786,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:LogicalVolume/Attribute:servers_list' => '物理机',
 	'Class:LogicalVolume/Attribute:servers_list+' => '使用此逻辑卷的物理机',
 	'Class:LogicalVolume/Attribute:virtualdevices_list' => '虚拟设备',
-	'Class:LogicalVolume/Attribute:virtualdevices_list+' => '使用此逻辑卷的所有虚拟设备',
+	'Class:LogicalVolume/Attribute:virtualdevices_list+' => '使用此逻辑卷的虚拟设备',
 ]);
 
 //
@@ -794,16 +794,16 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:lnkServerToVolume' => '链接 物理机/逻辑卷',
+	'Class:lnkServerToVolume' => '链接 服务器/逻辑卷',
 	'Class:lnkServerToVolume+' => '',
 	'Class:lnkServerToVolume/Name' => '%1$s / %2$s',
 	'Class:lnkServerToVolume/Attribute:volume_id' => '逻辑卷',
 	'Class:lnkServerToVolume/Attribute:volume_id+' => '',
 	'Class:lnkServerToVolume/Attribute:volume_name' => '逻辑卷名称',
 	'Class:lnkServerToVolume/Attribute:volume_name+' => '',
-	'Class:lnkServerToVolume/Attribute:server_id' => '物理机',
+	'Class:lnkServerToVolume/Attribute:server_id' => '服务器',
 	'Class:lnkServerToVolume/Attribute:server_id+' => '',
-	'Class:lnkServerToVolume/Attribute:server_name' => '物理机名称',
+	'Class:lnkServerToVolume/Attribute:server_name' => '服务器名称',
 	'Class:lnkServerToVolume/Attribute:server_name+' => '',
 	'Class:lnkServerToVolume/Attribute:size_used' => '已用容量',
 	'Class:lnkServerToVolume/Attribute:size_used+' => '',
@@ -843,9 +843,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:lnkSanToDatacenterDevice/Attribute:san_name+' => '',
 	'Class:lnkSanToDatacenterDevice/Attribute:datacenterdevice_id' => '设备',
 	'Class:lnkSanToDatacenterDevice/Attribute:datacenterdevice_id+' => '',
-	'Class:lnkSanToDatacenterDevice/Attribute:datacenterdevice_name' => '设备名称',
+	'Class:lnkSanToDatacenterDevice/Attribute:datacenterdevice_name' => '数据中心设备名称',
 	'Class:lnkSanToDatacenterDevice/Attribute:datacenterdevice_name+' => '',
-	'Class:lnkSanToDatacenterDevice/Attribute:san_port' => '交换机光口',
+	'Class:lnkSanToDatacenterDevice/Attribute:san_port' => '光口',
 	'Class:lnkSanToDatacenterDevice/Attribute:san_port+' => '',
 	'Class:lnkSanToDatacenterDevice/Attribute:datacenterdevice_port' => '设备光口',
 	'Class:lnkSanToDatacenterDevice/Attribute:datacenterdevice_port+' => '',
@@ -906,7 +906,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Software/Attribute:version' => '版本',
 	'Class:Software/Attribute:version+' => '',
 	'Class:Software/Attribute:documents_list' => '文档',
-	'Class:Software/Attribute:documents_list+' => '此软件的所有文档',
+	'Class:Software/Attribute:documents_list+' => '此软件相关的文档',
 	'Class:Software/Attribute:type' => '类型',
 	'Class:Software/Attribute:type+' => '',
 	'Class:Software/Attribute:type/Value:DBServer' => '数据库服务器',
@@ -920,11 +920,11 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Software/Attribute:type/Value:WebServer' => 'Web 服务器',
 	'Class:Software/Attribute:type/Value:WebServer+' => 'Web 服务器',
 	'Class:Software/Attribute:softwareinstance_list' => '软件实例',
-	'Class:Software/Attribute:softwareinstance_list+' => '此软件的所有实例',
+	'Class:Software/Attribute:softwareinstance_list+' => '此软件的实例',
 	'Class:Software/Attribute:softwarepatch_list' => '软件补丁',
-	'Class:Software/Attribute:softwarepatch_list+' => '此软件的所有补丁',
+	'Class:Software/Attribute:softwarepatch_list+' => '此软件的补丁',
 	'Class:Software/Attribute:softwarelicence_list' => '软件许可证',
-	'Class:Software/Attribute:softwarelicence_list+' => '此软件的所有许可证',
+	'Class:Software/Attribute:softwarelicence_list+' => '此软件的许可证',
 ]);
 
 //
@@ -937,10 +937,10 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Patch/Attribute:name' => '名称',
 	'Class:Patch/Attribute:name+' => '',
 	'Class:Patch/Attribute:documents_list' => '文档',
-	'Class:Patch/Attribute:documents_list+' => '此补丁相关的所有文档',
+	'Class:Patch/Attribute:documents_list+' => '此补丁相关的文档',
 	'Class:Patch/Attribute:description' => '描述',
 	'Class:Patch/Attribute:description+' => '',
-	'Class:Patch/Attribute:finalclass' => '补丁子类',
+	'Class:Patch/Attribute:finalclass' => '补丁类型',
 	'Class:Patch/Attribute:finalclass+' => '根本属性的名称',
 ]);
 
@@ -952,10 +952,10 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:OSPatch' => 'OS 补丁',
 	'Class:OSPatch+' => '',
 	'Class:OSPatch/Attribute:functionalcis_list' => '设备',
-	'Class:OSPatch/Attribute:functionalcis_list+' => '已安装此补丁的所有系统',
+	'Class:OSPatch/Attribute:functionalcis_list+' => '已安装此补丁的系统',
 	'Class:OSPatch/Attribute:osversion_id' => 'OS 版本',
 	'Class:OSPatch/Attribute:osversion_id+' => '',
-	'Class:OSPatch/Attribute:osversion_name' => '名称',
+	'Class:OSPatch/Attribute:osversion_name' => 'OS 版本名称',
 	'Class:OSPatch/Attribute:osversion_name+' => '',
 ]);
 
@@ -971,7 +971,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:SoftwarePatch/Attribute:software_name' => '软件名称',
 	'Class:SoftwarePatch/Attribute:software_name+' => '',
 	'Class:SoftwarePatch/Attribute:softwareinstances_list' => '软件实例',
-	'Class:SoftwarePatch/Attribute:softwareinstances_list+' => '已安装此软件补丁的所有系统',
+	'Class:SoftwarePatch/Attribute:softwareinstances_list+' => '已安装此软件补丁的系统',
 ]);
 
 //
@@ -985,7 +985,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Licence/Attribute:name' => '名称',
 	'Class:Licence/Attribute:name+' => '',
 	'Class:Licence/Attribute:documents_list' => '文档',
-	'Class:Licence/Attribute:documents_list+' => '此许可证相关的所有文档',
+	'Class:Licence/Attribute:documents_list+' => '此许可证相关的文档',
 	'Class:Licence/Attribute:org_id' => '组织',
 	'Class:Licence/Attribute:org_id+' => '',
 	'Class:Licence/Attribute:organization_name' => '组织名称',
@@ -1006,7 +1006,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Licence/Attribute:perpetual/Value:no+' => '否',
 	'Class:Licence/Attribute:perpetual/Value:yes' => '是',
 	'Class:Licence/Attribute:perpetual/Value:yes+' => '是',
-	'Class:Licence/Attribute:finalclass' => '许可证子类',
+	'Class:Licence/Attribute:finalclass' => '许可证类型',
 	'Class:Licence/Attribute:finalclass+' => '根本属性的名称',
 ]);
 
@@ -1023,9 +1023,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:OSLicence/Attribute:osversion_name' => 'OS 版本名称',
 	'Class:OSLicence/Attribute:osversion_name+' => '',
 	'Class:OSLicence/Attribute:virtualmachines_list' => '虚拟机',
-	'Class:OSLicence/Attribute:virtualmachines_list+' => '使用此许可证的所有虚拟机',
-	'Class:OSLicence/Attribute:servers_list' => '物理机',
-	'Class:OSLicence/Attribute:servers_list+' => '使用此许可证的所有物理机',
+	'Class:OSLicence/Attribute:virtualmachines_list+' => '使用此许可证的虚拟机',
+	'Class:OSLicence/Attribute:servers_list' => '服务器',
+	'Class:OSLicence/Attribute:servers_list+' => '使用此许可证的服务器',
 ]);
 
 //
@@ -1041,7 +1041,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:SoftwareLicence/Attribute:software_name' => '软件名称',
 	'Class:SoftwareLicence/Attribute:software_name+' => '',
 	'Class:SoftwareLicence/Attribute:softwareinstance_list' => '软件实例',
-	'Class:SoftwareLicence/Attribute:softwareinstance_list+' => '使用此许可证的所有系统',
+	'Class:SoftwareLicence/Attribute:softwareinstance_list+' => '使用此许可证的系统',
 ]);
 
 //
@@ -1094,7 +1094,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Brand/Attribute:logo' => 'Logo',
 	'Class:Brand/Attribute:logo+' => '',
 	'Class:Brand/Attribute:physicaldevices_list' => '物理设备',
-	'Class:Brand/Attribute:physicaldevices_list+' => '此品牌的所有物理设备',
+	'Class:Brand/Attribute:physicaldevices_list+' => '属于此品牌的所有物理设备',
 	'Class:Brand/UniquenessRule:name+' => '名称必须唯一',
 	'Class:Brand/UniquenessRule:name' => '此品牌已存在',
 ]);
@@ -1104,14 +1104,14 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:Model' => '型号',
+	'Class:Model' => '设备型号',
 	'Class:Model+' => '',
 	'Class:Model/ComplementaryName' => '%1$s - %2$s',
 	'Class:Model/Attribute:brand_id' => '品牌',
 	'Class:Model/Attribute:brand_id+' => '',
 	'Class:Model/Attribute:brand_name' => '品牌名称',
 	'Class:Model/Attribute:brand_name+' => '',
-	'Class:Model/Attribute:picture' => '相片',
+	'Class:Model/Attribute:picture' => '图片',
 	'Class:Model/Attribute:picture+' => '',
 	'Class:Model/Attribute:type' => '设备类型',
 	'Class:Model/Attribute:type+' => '',
@@ -1152,7 +1152,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Model/Attribute:type/Value:Phone' => '电话',
 	'Class:Model/Attribute:type/Value:Phone+' => '电话',
 	'Class:Model/Attribute:physicaldevices_list' => '物理设备',
-	'Class:Model/Attribute:physicaldevices_list+' => '此型号的所有物理设备',
+	'Class:Model/Attribute:physicaldevices_list+' => '属于此型号的所有物理设备',
 	'Class:Model/UniquenessRule:name_brand+' => '名称必须唯一',
 	'Class:Model/UniquenessRule:name_brand' => '此型号已存在',
 ]);
@@ -1165,7 +1165,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:NetworkDeviceType' => '网络设备类型',
 	'Class:NetworkDeviceType+' => '',
 	'Class:NetworkDeviceType/Attribute:networkdevicesdevices_list' => '网络设备',
-	'Class:NetworkDeviceType/Attribute:networkdevicesdevices_list+' => '此类型的所有网络设备',
+	'Class:NetworkDeviceType/Attribute:networkdevicesdevices_list+' => '属于此类型的所有网络设备',
 ]);
 
 //
@@ -1222,16 +1222,16 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:lnkFunctionalCIToOSPatch' => '链接 功能项/OS 补丁',
+	'Class:lnkFunctionalCIToOSPatch' => '链接 功能性配置项/OS 补丁',
 	'Class:lnkFunctionalCIToOSPatch+' => '',
 	'Class:lnkFunctionalCIToOSPatch/Name' => '%1$s / %2$s',
 	'Class:lnkFunctionalCIToOSPatch/Attribute:ospatch_id' => 'OS 补丁',
 	'Class:lnkFunctionalCIToOSPatch/Attribute:ospatch_id+' => '',
 	'Class:lnkFunctionalCIToOSPatch/Attribute:ospatch_name' => 'OS 补丁名称',
 	'Class:lnkFunctionalCIToOSPatch/Attribute:ospatch_name+' => '',
-	'Class:lnkFunctionalCIToOSPatch/Attribute:functionalci_id' => '功能项',
+	'Class:lnkFunctionalCIToOSPatch/Attribute:functionalci_id' => '功能性配置项',
 	'Class:lnkFunctionalCIToOSPatch/Attribute:functionalci_id+' => '',
-	'Class:lnkFunctionalCIToOSPatch/Attribute:functionalci_name' => '功能项名称',
+	'Class:lnkFunctionalCIToOSPatch/Attribute:functionalci_name' => '功能性配置项名称',
 	'Class:lnkFunctionalCIToOSPatch/Attribute:functionalci_name+' => '',
 ]);
 
@@ -1457,16 +1457,16 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:lnkApplicationSolutionToFunctionalCI' => '链接 应用方案/功能项',
+	'Class:lnkApplicationSolutionToFunctionalCI' => '链接 应用方案/功能性配置项',
 	'Class:lnkApplicationSolutionToFunctionalCI+' => '',
 	'Class:lnkApplicationSolutionToFunctionalCI/Name' => '%1$s / %2$s',
 	'Class:lnkApplicationSolutionToFunctionalCI/Attribute:applicationsolution_id' => '应用方案',
 	'Class:lnkApplicationSolutionToFunctionalCI/Attribute:applicationsolution_id+' => '',
 	'Class:lnkApplicationSolutionToFunctionalCI/Attribute:applicationsolution_name' => '应用方案名称',
 	'Class:lnkApplicationSolutionToFunctionalCI/Attribute:applicationsolution_name+' => '',
-	'Class:lnkApplicationSolutionToFunctionalCI/Attribute:functionalci_id' => '功能项',
+	'Class:lnkApplicationSolutionToFunctionalCI/Attribute:functionalci_id' => '功能性配置项',
 	'Class:lnkApplicationSolutionToFunctionalCI/Attribute:functionalci_id+' => '',
-	'Class:lnkApplicationSolutionToFunctionalCI/Attribute:functionalci_name' => '功能项名称',
+	'Class:lnkApplicationSolutionToFunctionalCI/Attribute:functionalci_name' => '功能性配置项名称',
 	'Class:lnkApplicationSolutionToFunctionalCI/Attribute:functionalci_name+' => '',
 ]);
 
@@ -1496,19 +1496,19 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Group' => '配置组',
 	'Class:Group+' => '',
 	'Class:Group/ComplementaryName' => '%1$s - %2$s',
-	'Class:Group/Attribute:name' => '名称',
+	'Class:Group/Attribute:name' => '配置组名称',
 	'Class:Group/Attribute:name+' => '',
 	'Class:Group/Attribute:status' => '状态',
 	'Class:Group/Attribute:status+' => '',
-	'Class:Group/Attribute:status/Value:implementation' => '生效',
-	'Class:Group/Attribute:status/Value:implementation+' => '生效',
+	'Class:Group/Attribute:status/Value:implementation' => '实施',
+	'Class:Group/Attribute:status/Value:implementation+' => '实施',
 	'Class:Group/Attribute:status/Value:obsolete' => '废弃',
 	'Class:Group/Attribute:status/Value:obsolete+' => '废弃',
 	'Class:Group/Attribute:status/Value:production' => '生产',
 	'Class:Group/Attribute:status/Value:production+' => '生产',
 	'Class:Group/Attribute:org_id' => '组织',
 	'Class:Group/Attribute:org_id+' => '',
-	'Class:Group/Attribute:owner_name' => '属主名称',
+	'Class:Group/Attribute:owner_name' => '所有者名称',
 	'Class:Group/Attribute:owner_name+' => '通用名称',
 	'Class:Group/Attribute:description' => '描述',
 	'Class:Group/Attribute:description+' => '',
@@ -1517,10 +1517,10 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Group/Attribute:parent_id' => '父级配置组',
 
 	'Class:Group/Attribute:parent_id+' => '',
-	'Class:Group/Attribute:parent_name' => '名称',
+	'Class:Group/Attribute:parent_name' => '父级配置组名称',
 	'Class:Group/Attribute:parent_name+' => '',
-	'Class:Group/Attribute:ci_list' => '相关的配置项',
-	'Class:Group/Attribute:ci_list+' => '此配置组相关的所有配置项',
+	'Class:Group/Attribute:ci_list' => '关联的配置项',
+	'Class:Group/Attribute:ci_list+' => '此配置组相关的配置项',
 	'Class:Group/Attribute:parent_id_friendlyname' => '父级配置组',
 	'Class:Group/Attribute:parent_id_friendlyname+' => '',
 ]);
@@ -1533,7 +1533,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:lnkGroupToCI' => '链接 配置组/配置项',
 	'Class:lnkGroupToCI+' => '',
 	'Class:lnkGroupToCI/Name' => '%1$s / %2$s',
-	'Class:lnkGroupToCI/Attribute:group_id' => '组',
+	'Class:lnkGroupToCI/Attribute:group_id' => '配置组',
 	'Class:lnkGroupToCI/Attribute:group_id+' => '',
 	'Class:lnkGroupToCI/Attribute:group_name' => '配置组名称',
 	'Class:lnkGroupToCI/Attribute:group_name+' => '',
@@ -1567,12 +1567,12 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:lnkDocumentToFunctionalCI' => '链接 文档/功能项',
+	'Class:lnkDocumentToFunctionalCI' => '链接 文档/功能性配置项',
 	'Class:lnkDocumentToFunctionalCI+' => '',
 	'Class:lnkDocumentToFunctionalCI/Name' => '%1$s / %2$s',
-	'Class:lnkDocumentToFunctionalCI/Attribute:functionalci_id' => '功能项',
+	'Class:lnkDocumentToFunctionalCI/Attribute:functionalci_id' => '功能性配置项',
 	'Class:lnkDocumentToFunctionalCI/Attribute:functionalci_id+' => '',
-	'Class:lnkDocumentToFunctionalCI/Attribute:functionalci_name' => '功能项名称',
+	'Class:lnkDocumentToFunctionalCI/Attribute:functionalci_name' => '功能性配置项名称',
 	'Class:lnkDocumentToFunctionalCI/Attribute:functionalci_name+' => '',
 	'Class:lnkDocumentToFunctionalCI/Attribute:document_id' => '文档',
 	'Class:lnkDocumentToFunctionalCI/Attribute:document_id+' => '',
@@ -1611,8 +1611,8 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Menu:Printer+' => '所有打印机',
 	'Menu:MobilePhone' => '手机',
 	'Menu:MobilePhone+' => '所有手机',
-	'Menu:PC' => '个人电脑',
-	'Menu:PC+' => '所有个人电脑',
+	'Menu:PC' => 'PC',
+	'Menu:PC+' => '所有 PC',
 	'Menu:NewCI' => '新建配置项',
 	'Menu:NewCI+' => '新建配置项',
 	'Menu:SearchCIs' => '搜索配置项',
@@ -1625,7 +1625,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Menu:ConfigManagement:Misc' => '杂项',
 	'Menu:Group' => '配置组',
 	'Menu:Group+' => '配置组',
-	'Menu:OSVersion' => 'OS版本',
+	'Menu:OSVersion' => 'OS 版本',
 	'Menu:OSVersion+' => '',
 	'Menu:Software' => '软件清单',
 	'Menu:Software+' => '软件清单',

@@ -49,10 +49,10 @@
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Organization' => '组织',
 	'Class:Organization+' => '',
-	'Class:Organization/Attribute:name' => '名称',
-	'Class:Organization/Attribute:name+' => '通用名称',
-	'Class:Organization/Attribute:code' => '编码',
-	'Class:Organization/Attribute:code+' => '组织编码 (Siret, DUNS,...)',
+	'Class:Organization/Attribute:name' => '组织名称',
+	'Class:Organization/Attribute:name+' => '常用名称',
+	'Class:Organization/Attribute:code' => '代码',
+	'Class:Organization/Attribute:code+' => '组织代码 (Siret, DUNS,...)',
 	'Class:Organization/Attribute:status' => '状态',
 	'Class:Organization/Attribute:status+' => '',
 	'Class:Organization/Attribute:status/Value:active' => '启用',
@@ -67,12 +67,12 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Organization/Attribute:deliverymodel_id+' => '',
 	'Class:Organization/Attribute:deliverymodel_name' => '交付模式名称',
 	'Class:Organization/Attribute:deliverymodel_name+' => '',
-	'Class:Organization/Attribute:parent_id_friendlyname' => '父级组织昵称',
-	'Class:Organization/Attribute:parent_id_friendlyname+' => '',
+	'Class:Organization/Attribute:parent_id_friendlyname' => '父级组织',
+	'Class:Organization/Attribute:parent_id_friendlyname+' => '父级组织',
 	'Class:Organization/Attribute:overview' => '概况',
 	'Organization:Overview:FunctionalCIs' => '此组织的所有配置项',
 	'Organization:Overview:FunctionalCIs:subtitle' => '按类型',
-	'Organization:Overview:Users' => '此组织里所有的'.ITOP_APPLICATION_SHORT.'用户',
+	'Organization:Overview:Users' => '此组织里的 '.ITOP_APPLICATION_SHORT.' 用户',
 ]);
 
 //
@@ -82,7 +82,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Location' => '位置',
 	'Class:Location+' => '任何类型的位置: 区域, 国家, 城市, 位置, 建筑, 楼层, 房间, 机架,...',
-	'Class:Location/Attribute:name' => '名称',
+	'Class:Location/Attribute:name' => '位置名称',
 	'Class:Location/Attribute:name+' => '',
 	'Class:Location/Attribute:status' => '状态',
 	'Class:Location/Attribute:status+' => '',
@@ -95,7 +95,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Location/Attribute:org_name' => '所属组织名称',
 	'Class:Location/Attribute:org_name+' => '',
 	'Class:Location/Attribute:address' => '地址',
-	'Class:Location/Attribute:address+' => '地址',
+	'Class:Location/Attribute:address+' => '通讯地址',
 	'Class:Location/Attribute:postal_code' => '邮编',
 	'Class:Location/Attribute:postal_code+' => '邮政编码',
 	'Class:Location/Attribute:city' => '城市',
@@ -116,7 +116,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Contact' => '联系人',
 	'Class:Contact+' => '',
 	'Class:Contact/ComplementaryName' => '%1$s - %2$s',
-	'Class:Contact/Attribute:name' => '名称',
+	'Class:Contact/Attribute:name' => '联系人名称',
 	'Class:Contact/Attribute:name+' => '',
 	'Class:Contact/Attribute:status' => '状态',
 	'Class:Contact/Attribute:status+' => '',
@@ -126,9 +126,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Contact/Attribute:status/Value:inactive+' => '停用',
 	'Class:Contact/Attribute:org_id' => '组织',
 	'Class:Contact/Attribute:org_id+' => '',
-	'Class:Contact/Attribute:org_name' => '组织',
+	'Class:Contact/Attribute:org_name' => '组织名称',
 	'Class:Contact/Attribute:org_name+' => '',
-	'Class:Contact/Attribute:email' => '电子邮件',
+	'Class:Contact/Attribute:email' => '邮箱',
 	'Class:Contact/Attribute:email+' => '',
 	'Class:Contact/Attribute:phone' => '电话',
 	'Class:Contact/Attribute:phone+' => '',
@@ -138,10 +138,10 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Contact/Attribute:notify/Value:no+' => '否',
 	'Class:Contact/Attribute:notify/Value:yes' => '是',
 	'Class:Contact/Attribute:notify/Value:yes+' => '是',
-	'Class:Contact/Attribute:function' => '职务',
+	'Class:Contact/Attribute:function' => '职责',
 	'Class:Contact/Attribute:function+' => '',
 	'Class:Contact/Attribute:cis_list' => '配置项',
-	'Class:Contact/Attribute:cis_list+' => '此联系人相关的所有配置项',
+	'Class:Contact/Attribute:cis_list+' => '此联系人相关的配置项',
 	'Class:Contact/Attribute:finalclass' => '联系人类型',
 	'Class:Contact/Attribute:finalclass+' => '根本属性的名称',
 ]);
@@ -158,33 +158,33 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Person/Attribute:name+' => '',
 	'Class:Person/Attribute:first_name' => '名',
 	'Class:Person/Attribute:first_name+' => '',
-	'Class:Person/Attribute:employee_number' => '员工编号',
+	'Class:Person/Attribute:employee_number' => '工号',
 	'Class:Person/Attribute:employee_number+' => '',
 	'Class:Person/Attribute:mobile_phone' => '手机',
 	'Class:Person/Attribute:mobile_phone+' => '',
 	'Class:Person/Attribute:location_id' => '位置',
 	'Class:Person/Attribute:location_id+' => '',
-	'Class:Person/Attribute:location_name' => '名称',
+	'Class:Person/Attribute:location_name' => '位置名称',
 	'Class:Person/Attribute:location_name+' => '',
 	'Class:Person/Attribute:manager_id' => '经理',
 	'Class:Person/Attribute:manager_id+' => '',
-	'Class:Person/Attribute:manager_name' => '经理姓名',
+	'Class:Person/Attribute:manager_name' => '经理名称',
 	'Class:Person/Attribute:manager_name+' => '',
 	'Class:Person/Attribute:team_list' => '团队',
-	'Class:Person/Attribute:team_list+' => '此人所属的团队',
+	'Class:Person/Attribute:team_list+' => '个体归属的团队',
 	'Class:Person/Attribute:tickets_list' => '工单',
 	'Class:Person/Attribute:tickets_list+' => '此人发起的工单',
 	'Class:Person/Attribute:user_list' => '用户',
-	'Class:Person/Attribute:user_list+' => '此人相关的所有用户',
+	'Class:Person/Attribute:user_list+' => '此个体相关的用户',
 	'Class:Person/Attribute:manager_id_friendlyname' => '经理昵称',
 	'Class:Person/Attribute:manager_id_friendlyname+' => '',
 	'Class:Person/Attribute:picture' => '头像',
 	'Class:Person/Attribute:picture+' => '',
-	'Class:Person/UniquenessRule:employee_number+' => '同一组织内的员工号必须唯一',
-	'Class:Person/UniquenessRule:employee_number' => '\'$this->org_name$\' 内已经有人占用了这个员工号',
+	'Class:Person/UniquenessRule:employee_number+' => '同一组织内的工号必须唯一',
+	'Class:Person/UniquenessRule:employee_number' => '\'$this->org_name$\' 内已经有人占用了这个工号',
 	'Class:Person/UniquenessRule:name+' => '同一组织内的员工姓名必须唯一',
 	'Class:Person/UniquenessRule:name' => '\'$this->org_name$\' 内已经有人叫这个名字',
-	'Class:Person/Error:ChangingOrgDenied' => '无法移动此人到组织 \'%1$s\' 因为这将终端其用户门户的访问, 其关联的用户没有被授权访问此组织',
+	'Class:Person/Error:ChangingOrgDenied' => '无法移动此个体到组织 \'%1$s\' 因为这将会中断其对门户的访问, 其关联的用户没有被授权访问此组织',
 ]);
 
 //
@@ -196,9 +196,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Team+' => '',
 	'Class:Team/ComplementaryName' => '%1$s - %2$s',
 	'Class:Team/Attribute:persons_list' => '成员',
-	'Class:Team/Attribute:persons_list+' => '此团队包含的所有成员',
+	'Class:Team/Attribute:persons_list+' => '此团队包含的成员',
 	'Class:Team/Attribute:tickets_list' => '工单',
-	'Class:Team/Attribute:tickets_list+' => '此团队的所有工单',
+	'Class:Team/Attribute:tickets_list+' => '此团队分配到的工单',
 ]);
 
 //
@@ -209,7 +209,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Document' => '文档',
 	'Class:Document+' => '',
 	'Class:Document/ComplementaryName' => '%1$s - %2$s - %3$s',
-	'Class:Document/Attribute:name' => '名称',
+	'Class:Document/Attribute:name' => '文档名称',
 	'Class:Document/Attribute:name+' => '',
 	'Class:Document/Attribute:org_id' => '组织',
 	'Class:Document/Attribute:org_id+' => '',
@@ -232,7 +232,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:Document/Attribute:status/Value:published' => '正式',
 	'Class:Document/Attribute:status/Value:published+' => '',
 	'Class:Document/Attribute:cis_list' => '配置项',
-	'Class:Document/Attribute:cis_list+' => '此文档相关的所有配置项',
+	'Class:Document/Attribute:cis_list+' => '此文档相关的配置项',
 	'Class:Document/Attribute:finalclass' => '文档类型',
 	'Class:Document/Attribute:finalclass+' => '根本属性的名称',
 ]);
@@ -255,7 +255,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:DocumentNote' => '文档笔记',
 	'Class:DocumentNote+' => '',
-	'Class:DocumentNote/Attribute:text' => '正文',
+	'Class:DocumentNote/Attribute:text' => '内容',
 	'Class:DocumentNote/Attribute:text+' => '',
 ]);
 
@@ -275,11 +275,11 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:Typology' => '拓扑',
+	'Class:Typology' => '类型',
 	'Class:Typology+' => '',
 	'Class:Typology/Attribute:name' => '名称',
 	'Class:Typology/Attribute:name+' => '',
-	'Class:Typology/Attribute:finalclass' => '拓扑类型',
+	'Class:Typology/Attribute:finalclass' => '类型',
 	'Class:Typology/Attribute:finalclass+' => '根本属性的名称',
 ]);
 
@@ -315,7 +315,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:lnkPersonToTeam/Attribute:team_name' => '团队名称',
 	'Class:lnkPersonToTeam/Attribute:team_name+' => '',
 	'Class:lnkPersonToTeam/Attribute:person_id' => '个体',
-	'Class:lnkPersonToTeam/Attribute:person_id+' => '团队中的成员',
+	'Class:lnkPersonToTeam/Attribute:person_id+' => '团队的成员',
 	'Class:lnkPersonToTeam/Attribute:person_name' => '姓名',
 	'Class:lnkPersonToTeam/Attribute:person_name+' => '',
 	'Class:lnkPersonToTeam/Attribute:role_id' => '角色',
@@ -331,7 +331,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Menu:DataAdministration' => '数据管理',
 	'Menu:DataAdministration+' => '数据管理',
-	'Menu:Catalogs' => '类型',
+	'Menu:Catalogs' => '类别',
 	'Menu:Catalogs+' => '数据类型',
 	'Menu:Audit' => '审计',
 	'Menu:Audit+' => '审计',
@@ -362,10 +362,10 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Menu:SearchContacts+' => '搜索联系人',
 	'Menu:ConfigManagement:Shortcuts' => '快捷方式',
 	'Menu:ConfigManagement:AllContacts' => '所有联系人: %1$d',
-	'Menu:Typology' => '拓扑配置',
-	'Menu:Typology+' => '拓扑配置',
+	'Menu:Typology' => '类型管理',
+	'Menu:Typology+' => '类型管理',
 	'UI_WelcomeMenu_AllConfigItems' => '摘要',
-	'Menu:ConfigManagement:Typology' => '拓扑配置',
+	'Menu:ConfigManagement:Typology' => '类型管理',
 ]);
 
 // Add translation for Fieldsets
@@ -381,5 +381,5 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 // Themes
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'theme:fullmoon' => 'Full moon',
-	'theme:test-red' => '测试实例 (红色)',
+	'theme:test-red' => 'Test instance (红色)',
 ]);
