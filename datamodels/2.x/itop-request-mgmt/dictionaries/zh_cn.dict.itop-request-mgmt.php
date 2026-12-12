@@ -265,7 +265,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Portal:TitleDetailsFor_Service' => '服务详情',
 	'Portal:Button:CreateRequestFromService' => '新建服务需求',
 	'Portal:ListOpenRequests' => '列出打开需求',
-	'Portal:UserRequest:MoreInfo' => '更多详细信息',
+	'Portal:UserRequest:MoreInfo' => '更多信息',
 	'Portal:Details-Service-Element' => '服务元素',
 	'Portal:NoClosedTicket' => '没有关闭的需求',
 	'Portal:NoService' => '',
