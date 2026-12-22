@@ -45,7 +45,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'UI:Layout:ActivityPanel:ComposeButton:Tooltip' => '撰写新的条目',
 
 	// Case log entry
-	'UI:Layout:ActivityPanel:MultipleEntriesSaveConfirmation:Title' => '保存多个条目',
+	'UI:Layout:ActivityPanel:MultipleEntriesSaveConfirmation:Title' => '保存多个日志',
 	'UI:Layout:ActivityPanel:MultipleEntriesSaveConfirmation:Explanation' => '点击 "保存" 按钮, 将会一次性提交所有已编辑的日志.',
 
 	// Notification entry

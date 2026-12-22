@@ -388,7 +388,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Menu:AdminTools+' => '管理工具',
 	'Menu:AdminTools?' => '具有管理员角色的用户才能使用的工具',
 	'Menu:CSVImportMenu' => 'CSV 导入',
-	'Menu:CSVImportMenu+' => '批量增改',
+	'Menu:CSVImportMenu+' => '批量创建或修改',
 	'Menu:DataModelMenu' => '数据模型',
 	'Menu:DataModelMenu+' => '数据模型概况',
 	'Menu:ExportMenu' => '导出',
@@ -663,7 +663,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'UI:CSVReport-Value-Issue-AllowedValues'    => '允许 \'%1$s\' 值: %2$s',
 	'UI:CSVReport-Value-Issue-Unknown'          => '属性 \'%1$s\' 未知的值: %2$s',
 	'UI:CSVReport-Row-Issue-Inconsistent'       => '属性不一致: %1$s',
-	'UI:CSVReport-Row-Issue-Attribute'          => '错误的属性',
+	'UI:CSVReport-Row-Issue-Attribute'          => '属性值异常',
 	'UI:CSVReport-Row-Issue-MissingExtKey'      => '创建失败, 因为缺少外键: %1$s',
 	'UI:CSVReport-Row-Issue-DateFormat'         => '日期格式错误',
 	'UI:CSVReport-Row-Issue-ExpectedDateFormat' => '预期格式: %1$s',
@@ -767,7 +767,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'UI:Schema:AttributeCode+'         => '属性的内部编码',
 	'UI:Schema:Label'                  => '标签',
 	'UI:Schema:Label+'                 => '属性标签',
-	'UI:Schema:Type'                   => '类别',
+	'UI:Schema:Type'                   => '类型',
 
 	'UI:Schema:Type+' => '属性的数据类型',
 	'UI:Schema:Origin' => '来源',
@@ -970,7 +970,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 
 	'UI:ConfigMgmtMenuOverview:Title' => '配置管理仪表盘',
 	'UI-ConfigMgmtMenuOverview-FunctionalCIbyStatus' => '配置项(按状态)',
-	'UI-ConfigMgmtMenuOverview-FunctionalCIByType' => '配置项(按类别)',
+	'UI-ConfigMgmtMenuOverview-FunctionalCIByType' => '配置项(按类型)',
 
 	'UI:RequestMgmtMenuOverview:Title' => '需求管理仪表盘',
 	'UI-RequestManagementOverview-RequestByService' => '按服务划分需求',
@@ -1221,9 +1221,9 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'UI:Dashboard:Actions' => '仪表盘操作',
 	'UI:Dashboard:NotUpToDateUntilContainerSaved' => '此仪表盘展示的信息不包含尚未保存的修改.',
 
-	'UI:DashletCreation:Title' => '新建仪表',
+	'UI:DashletCreation:Title' => '新建仪表盘',
 	'UI:DashletCreation:Dashboard' => '仪表盘',
-	'UI:DashletCreation:DashletType' => '仪表类型',
+	'UI:DashletCreation:DashletType' => '仪表盘类型',
 	'UI:DashletCreation:EditNow' => '编辑仪表盘',
 
 	'UI:DashboardEdit:Title' => '仪表盘编辑器',
@@ -1451,7 +1451,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'ExcelExporter:Done' => '完成.',
 	'ExcelExport:AutoDownload' => '导出准备好之后自动开始下载',
 	'ExcelExport:PreparingExport' => '正在准备导出...',
-	'ExcelExport:Statistics' => '状态',
+	'ExcelExport:Statistics' => '统计',
 	'portal:legacy_portal' => '终端门户',
 	'portal:backoffice' => ITOP_APPLICATION_SHORT.' 后台管理界面',
 
@@ -1464,7 +1464,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'UI:Menu:KillConcurrentLock' => '消除并发修改锁定!',
 
 	'UI:Menu:ExportPDF' => 'PDF 导出...',
-	'UI:Menu:PrintableVersion' => '优质打印版本',
+	'UI:Menu:PrintableVersion' => '适合打印的版本',
 
 	'UI:BrowseInlineImages' => '浏览图片...',
 	'UI:UploadInlineImageLegend' => '上传新图片',

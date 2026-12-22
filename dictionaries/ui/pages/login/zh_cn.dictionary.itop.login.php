@@ -47,7 +47,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'UI:LogOff:ClickHereToLoginAgain'              => '点击这里再次登录...',
 	'UI:ChangePwdMenu'                             => '修改密码...',
 	'UI:Login:PasswordChanged'                     => '密码已成功设置!',
-	'UI:Login:PasswordNotChanged'                  => '错误!密码未改变!',
+	'UI:Login:PasswordNotChanged'                  => '错误:密码未改变!',
 	'UI:Login:RetypePwdDoesNotMatch'               => '新密码输入不一致!',
 	'UI:Button:Login'                              => '登录 '.ITOP_APPLICATION_SHORT,
 	'UI:Login:Error:AccessRestricted'              => ITOP_APPLICATION_SHORT.' 访问被限制. 请联系管理员.',

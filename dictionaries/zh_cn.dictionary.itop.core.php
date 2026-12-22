@@ -24,7 +24,7 @@
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Core:DeletedObjectLabel' => '%1s (已删除)',
-	'Core:DeletedObjectTip' => '对象已被删除于 %1$s (%2$s)',
+	'Core:DeletedObjectTip' => '对象已在 %1$s (%2$s) 被删除',
 
 	'Core:UnknownObjectLabel' => '找不到对象 (类: %1$s, id: %2$d)',
 	'Core:UnknownObjectTip' => '对象没有找到. 其可能已经被删除并且日志已经被清除.',
@@ -251,7 +251,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:CMDBChangeOp' => '修改操作跟踪',
 	'Class:CMDBChangeOp+' => '记录某人某天对某个对象的修改',
-	'Class:CMDBChangeOp/Attribute:change' => '修改',
+	'Class:CMDBChangeOp/Attribute:change' => '变更',
 	'Class:CMDBChangeOp/Attribute:change+' => '',
 	'Class:CMDBChangeOp/Attribute:date' => '日期',
 	'Class:CMDBChangeOp/Attribute:date+' => '记录修改的日期和时间',
@@ -469,7 +469,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 //
 
 Dict::Add('ZH CN', 'Chinese', '简体中文', [
-	'Class:EventLoginUsage' => '登录频率',
+	'Class:EventLoginUsage' => '登录使用情况',
 	'Class:EventLoginUsage+' => '记录登录活动',
 	'Class:EventLoginUsage/Attribute:user_id' => '登录名',
 	'Class:EventLoginUsage/Attribute:user_id+' => '',
@@ -1008,7 +1008,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:AsyncSendEmail/Attribute:to'                                        => '收件人',
 	'Class:AsyncSendEmail/Attribute:subject'                                   => '主题',
 	'Class:AsyncSendEmail/Attribute:body'                                      => '正文',
-	'Class:AsyncSendEmail/Attribute:header'                                    => '标题',
+	'Class:AsyncSendEmail/Attribute:header'                                    => '邮件头',
 	'Class:CMDBChangeOpSetAttributeOneWayPassword'                             => '加密密码',
 	'Class:CMDBChangeOpSetAttributeOneWayPassword/Attribute:prev_pwd'          => '原值',
 	'Class:CMDBChangeOpSetAttributeEncrypted'                                  => '加密字段',
@@ -1023,7 +1023,7 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'Class:SynchroAttribute/Attribute:update_policy'                           => '更新策略',
 	'Class:SynchroAttribute/Attribute:update_policy/Value:master_locked'       => '已锁定',
 	'Class:SynchroAttribute/Attribute:update_policy/Value:master_unlocked'     => '未锁定',
-	'Class:SynchroAttribute/Attribute:update_policy/Value:write_if_empty'      => '初始化为空',
+	'Class:SynchroAttribute/Attribute:update_policy/Value:write_if_empty'      => '如果为空则初始化',
 	'Class:SynchroAttribute/Attribute:finalclass'                              => '类',
 	'Class:SynchroAttExtKey'                                                   => '同步属性 (外键)',
 	'Class:SynchroAttExtKey/Attribute:reconciliation_attcode'                  => '匹配属性',
