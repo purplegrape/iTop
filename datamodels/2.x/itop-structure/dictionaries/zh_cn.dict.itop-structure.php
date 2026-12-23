@@ -383,3 +383,10 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', [
 	'theme:fullmoon' => 'Full moon',
 	'theme:test-red' => 'Test instance (红色)',
 ]);
+
+// Last name or family name comes first in Chinese culture, 
+// so we need to change the order of the name display in iTop. 
+Dict::Add('ZH CN', 'Chinese', '简体中文', [
+	'Class:Person/Name' => '%2$s %1$s',
+	'Class:Person/Name+' => '',
+]);
